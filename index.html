@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stargirl — Graphic Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── CURSOR ─── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">Star<span class="dot">.</span></div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero__noise"></div>
+    <div class="hero__blob hero__blob--1"></div>
+    <div class="hero__blob hero__blob--2"></div>
+
+    <div class="hero__marquee-wrap">
+      <div class="hero__marquee">
+        <span>Graphic Design &nbsp;✦&nbsp; Art Direction &nbsp;✦&nbsp; Visual Storytelling &nbsp;✦&nbsp; Branding &nbsp;✦&nbsp; UI Design &nbsp;✦&nbsp;</span>
+        <span>Graphic Design &nbsp;✦&nbsp; Art Direction &nbsp;✦&nbsp; Visual Storytelling &nbsp;✦&nbsp; Branding &nbsp;✦&nbsp; UI Design &nbsp;✦&nbsp;</span>
+      </div>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__text">
+        <p class="hero__eyebrow">2026 Edition</p>
+        <h1 class="hero__title">
+          <span class="word">Port</span><span class="word accent">a</span><span class="word">folio</span>
+        </h1>
+        <p class="hero__sub">Kelly Riva — Graphic Designer &amp; Art Director</p>
+        <p class="hero__desc">I create visual messages with a clear and well-defined concept, capable of connecting with the audience in an aesthetic and functional way.</p>
+        <div class="hero__btns">
+          <button class="btn btn--primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View Projects</button>
+          <button class="btn btn--ghost" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">About Me</button>
+        </div>
+      </div>
+
+      <div class="hero__photo-wrap">
+        <div class="hero__photo-ring">
+          <div class="hero__photo-placeholder" id="heroPhoto">
+            <span>📷</span>
+            <img src="./photo_2026-04-17_17-03-54.jpg" alt="">
+            <!-- <p>Your Photo Here</p> -->
+            <!-- <label class="upload-label" for="photoUpload">Upload Photo</label> -->
+            <input type="file" id="photoUpload" accept="image/*" style="display:none" />
+          </div>
+        </div>
+        <div class="hero__star hero__star--1">✦</div>
+        <div class="hero__star hero__star--2">★</div>
+        <div class="hero__star hero__star--3">✦</div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="about section" id="about">
+    <div class="about__ticker">
+      <div class="ticker-inner">
+        <span>ABOUT ME &nbsp;&nbsp;</span><span>ABOUT ME &nbsp;&nbsp;</span><span>ABOUT ME &nbsp;&nbsp;</span>
+        <span>ABOUT ME &nbsp;&nbsp;</span><span>ABOUT ME &nbsp;&nbsp;</span><span>ABOUT ME &nbsp;&nbsp;</span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__photo-col">
+          <div class="about__photo-frame" id="aboutPhoto">
+            <div class="about__photo-placeholder">
+              <span>📷</span>
+              <img src="./f6e2d9fefdfe138990e6ac05b857964e (1).jpg" alt="">
+            </div>
+          </div>
+          <div class="about__deco about__deco--diamond">◆</div>
+          <div class="about__deco about__deco--star">✦</div>
+        </div>
+
+        <div class="about__text-col">
+          <p class="section-label">Hello!</p>
+          <h2 class="section-title"></h2>
+          <p class="about__body">I am <strong>Donieva</strong>, a Graphic Design and Art Direction student, passionate about taking on new challenges and constantly learning in the professional field.</p>
+          <p class="about__body">My goal is to create visual messages with a clear and well-defined concept, capable of connecting with the audience in an aesthetic and functional way.</p>
+
+          <div class="about__contacts">
+            <h3>Contacts</h3>
+            <div class="contact-row">
+              <span class="contact-icon">✉</span>
+              <a href="mailto:rivakelly664@gmail.com">crescdonieva@gmail.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-icon">Be</span>
+              <a href="#" target="_blank">Donieva — stargirl</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-icon">☎</span>
+              <span>88 334 69 09</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <p class="section-label">Portfolio</p>
+      <h2 class="section-title">My Projects</h2>
+
+      <div class="projects__filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="ui">UI Design</button>
+        <button class="filter-btn" data-filter="illustration">Illustration</button>
+        <button class="filter-btn" data-filter="print">Print</button>
+      </div>
+
+      <div class="projects__grid" id="projectsGrid">
+
+        <div class="project-card" data-category="branding">
+          <div class="project-card__img project-card__img--1">
+            <img src="./image copy.png" alt="">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Branding</span>
+              <h3>Website</h3>
+              <p>Sushi House website</p>
+              <a href="https://stardonieva.github.io/sushihouse/" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Website</h3>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="ui">
+          <div class="project-card__img project-card__img--2" >
+            <img src="./image.png" alt="">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Coding</span>
+              <h3>Game</h3>
+              <p>This is clicker game </p>
+              <a href="https://stardonieva.github.io/clicker/" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Game clicker</h3>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="illustration">
+          <div class="project-card__img project-card__img--3">
+            <img src="./photo_2026-04-17_16-42-03.jpg" alt="">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Coding</span>
+              <h3>Game </h3>
+              <p>Rock paper game is here</p>
+              <a href="https://stardonieva.github.io/game/" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Game</h3>
+            <span>2023</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="print">
+          <div class="project-card__img project-card__img--4">
+            <img src="./photo_2026-04-17_16-43-03.jpg" alt="">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Store</span>
+              <h3>Event Poster</h3>
+              <p>Donieva's store </p>
+              <a href="https://stardonieva.github.io/donieva-store/" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Event Poster</h3>
+            <span>2023</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="branding">
+          <div class="project-card__img project-card__img--5">
+            <img src="./photo_2026-04-17_16-44-25.jpg" alt="">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Movie</span>
+              <h3>Creating Movie</h3>
+              <p>There are a  lot of films</p>
+              <a href="https://stardonieva.github.io/warnerwork/" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>MOvies</h3>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="ui">
+          <div class="project-card__img project-card__img--6">
+            <img src="./photo_2026-04-17_16-45-33.jpg" alt="">
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Education </span>
+              <h3>Website</h3>
+              <p>Sensorika educatiuon website</p>
+              <a href="https://stardonieva.github.io/sensorika.com/" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Education</h3>
+            <span>2023</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Add Project Modal Trigger
+      <div class="projects__add">
+        <button class="btn btn--dashed" id="addProjectBtn">+ Add Your Project</button>
+      </div>
+    </div> -->
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="skills section" id="skills">
+    <div class="skills__bg"></div>
+    <div class="container">
+      <p class="section-label light">Expertise</p>
+      <h2 class="section-title light">Skills &amp; Tools</h2>
+
+      <div class="skills__grid">
+        <div class="skills__col">
+          <h3 class="skills__col-title">Education</h3>
+
+          <div class="edu-item">
+            <span class="edu-badge">Languages</span>
+            <p class="edu-years">2019 – 2023</p>
+            <p class="edu-school">Asociación Cultural Peruano Británica</p>
+            <p class="edu-field">English Language</p>
+          </div>
+
+          <div class="edu-item">
+            <span class="edu-badge">Higher Education</span>
+            <p class="edu-years">2023 – Present</p>
+            <p class="edu-school">Escuela de Educación Superior Toulouse Lautrec</p>
+            <p class="edu-field">Graphic Design &amp; Art Direction</p>
+          </div>
+        </div>
+
+        <div class="skills__col">
+          <h3 class="skills__col-title">Software</h3>
+          <div class="software-grid">
+            <div class="software-item">
+              <div class="software-icon ps">Ps</div>
+              <p>Photoshop</p>
+            </div>
+            <div class="software-item">
+              <div class="software-icon ai">Ai</div>
+              <p>Illustrator</p>
+            </div>
+            <div class="software-item">
+              <div class="software-icon canva">Ca</div>
+              <p>Canva</p>
+            </div>
+            <div class="software-item">
+              <div class="software-icon pr">Pr</div>
+              <p>Premiere Pro</p>
+            </div>
+            <div class="software-item">
+              <div class="software-icon proc">Pc</div>
+              <p>Procreate</p>
+            </div>
+          </div>
+
+          <h3 class="skills__col-title" style="margin-top: 2rem;">Soft Skills</h3>
+          <div class="soft-skills">
+            <span class="soft-tag">Team Work</span>
+            <span class="soft-tag">Adaptability</span>
+            <span class="soft-tag">Empathy</span>
+            <span class="soft-tag">Creativity</span>
+            <span class="soft-tag">Communication</span>
+            <span class="soft-tag">Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <p class="section-label">Let's Talk</p>
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact__sub">Have a project in mind? I'd love to hear about it. Send me a message and I'll get back to you as soon as possible.</p>
+
+      <div class="contact__grid">
+        <div class="contact__form-wrap">
+          <div class="contact__form">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" id="cName" />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" id="cEmail" />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell me about your project..." id="cMsg" rows="5"></textarea>
+            </div>
+            <button class="btn btn--primary full" id="sendBtn">Send Message ✦</button>
+            <p class="form-success" id="formSuccess">✓ Message sent! I'll reply soon.</p>
+          </div>
+        </div>
+
+        <div class="contact__info-wrap">
+          <div class="contact__info-card">
+            <h3>Contact Info</h3>
+            <div class="ci-row">
+              <div class="ci-icon">✉</div>
+              <div>
+                <p class="ci-label">Email</p>
+                <a href="mailto:rivakelly664@gmail.com">crescdonieva@gmail.com</a>
+              </div>
+            </div>
+            <div class="ci-row">
+              <div class="ci-icon">Be</div>
+              <div>
+                <p class="ci-label">star</p>
+                <a href="#">Donieva</a>
+              </div>
+            </div>
+            <div class="ci-row">
+              <div class="ci-icon">☎</div>
+              <div>
+                <p class="ci-label">Phone</p>
+                <span>88 334 69 09</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__deco-star">✦</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer__marquee-wrap">
+      <div class="footer__marquee">
+        <span>Donieva ✦ Graphic Designer ✦ Art Direction ✦ Visual Storytelling ✦ </span>
+        <span>Donieva ✦ Graphic Designer ✦ Art Direction ✦ Visual Storytelling ✦ </span>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Stargirl. All rights reserved.</p>
+      <p>Designed with ♥ and creativity.</p>
+    </div>
+  </footer>
+
+  <!-- ─── ADD PROJECT MODAL ─── -->
+  <!-- <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal__close" id="modalClose">✕</button>
+      <h2>Add a Project</h2>
+      <div class="form-group">
+        <label>Project Title</label>
+        <input type="text" id="pTitle" placeholder="e.g. Brand Identity" />
+      </div>
+      <div class="form-group">
+        <label>Category</label>
+        <select id="pCategory">
+          <option value="branding">Branding</option>
+          <option value="ui">UI Design</option>
+          <option value="illustration">Illustration</option>
+          <option value="print">Print</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Description</label>
+        <textarea id="pDesc" rows="3" placeholder="Brief description..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>Year</label>
+        <input type="text" id="pYear" placeholder="2025" />
+      </div>
+      <!-- <button class="btn btn--primary full" id="saveProject">Add Project ✦</button> -->
+    <!-- </div> -->
+  <!-- </div> --> -->
+
+  <script src="script.js"></script>
+</body>
+</html>
